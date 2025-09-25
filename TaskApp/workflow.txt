@@ -1,0 +1,4 @@
+1. git status  (Check which files status)
+2. git add .   (Add all changed files to be saved)
+3. git commit -m "feat: Add user registration and display functionality" (Save the changes with a message)
+4. git push     (Upload the saved changes to GitHub)
